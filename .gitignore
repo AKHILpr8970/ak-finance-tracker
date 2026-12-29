@@ -1,0 +1,20 @@
+# Build output
+target/
+node_modules/
+dist/
+
+# Local settings with passwords: never commit
+application-local.properties
+
+# Personal bank statements: never commit. Only the invented sample is allowed.
+samples/
+*.pdf
+!docs/sample-statement.pdf
+
+# IDE and OS files
+nbactions-*.xml
+nb-configuration.xml
+.idea/
+.vscode/
+Thumbs.db
+*.log

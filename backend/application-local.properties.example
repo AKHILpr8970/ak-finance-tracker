@@ -1,0 +1,3 @@
+# Copy this file to application-local.properties and set your own password.
+# It must match the password you chose when running database/create-database.sql.
+spring.datasource.password=CHANGE_ME

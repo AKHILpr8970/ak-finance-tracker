@@ -1,0 +1,501 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, 'Segoe UI', sans-serif;
+  color: #1f2933;
+  background: #f5f7fa;
+}
+
+h1 {
+  margin-top: 0;
+  font-size: 1.5rem;
+}
+
+h2 {
+  margin-top: 0;
+  font-size: 1.15rem;
+}
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 0.75rem 1.5rem;
+  background: #fff;
+  border-bottom: 1px solid #d9e2ec;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+}
+
+nav a {
+  color: #486581;
+  text-decoration: none;
+}
+
+nav a.active {
+  color: #0b5cad;
+  font-weight: 600;
+}
+
+.who {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-left: auto;
+}
+
+.page {
+  max-width: 56rem;
+  margin: 2rem auto;
+  padding: 0 1.5rem;
+}
+
+.card {
+  max-width: 26rem;
+  margin: 2rem auto;
+  padding: 1.5rem 2rem;
+  background: #fff;
+  border: 1px solid #d9e2ec;
+  border-radius: 8px;
+}
+
+.page .card {
+  margin-left: 0;
+}
+
+.loading {
+  text-align: center;
+  margin-top: 4rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+input,
+select {
+  display: block;
+  width: 100%;
+  margin-top: 0.25rem;
+  padding: 0.5rem;
+  font: inherit;
+  border: 1px solid #829ab1;
+  border-radius: 4px;
+}
+
+small {
+  font-weight: 400;
+  color: #52606d;
+}
+
+button {
+  padding: 0.5rem 1rem;
+  font: inherit;
+  color: #fff;
+  background: #0b5cad;
+  border: 1px solid #0b5cad;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.6;
+}
+
+button.secondary {
+  padding: 0.3rem 0.7rem;
+  color: #0b5cad;
+  background: #fff;
+}
+
+.card > button.secondary {
+  margin-top: 0.75rem;
+}
+
+.actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border: 1px solid #d9e2ec;
+}
+
+th,
+td {
+  padding: 0.6rem 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid #d9e2ec;
+}
+
+.error {
+  color: #ab091e;
+}
+
+.notice {
+  padding: 0.5rem 0.75rem;
+  background: #e3f2e6;
+  border-radius: 4px;
+}
+
+.card.wide {
+  max-width: none;
+}
+
+.fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+  gap: 0 1rem;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 0 1rem;
+}
+
+.month {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.5rem;
+}
+
+.month button {
+  margin-bottom: 1rem;
+  padding: 0.5rem 0.7rem;
+}
+
+.check {
+  font-weight: 400;
+}
+
+.check input {
+  display: inline;
+  width: auto;
+  margin: 0 0.5rem 0 0;
+}
+
+.amount {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.spaced {
+  margin-top: 2rem;
+}
+
+.period {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.period button {
+  padding: 0.4rem 0.8rem;
+}
+
+.switch {
+  display: flex;
+  gap: 0.25rem;
+  margin-right: 1rem;
+}
+
+.period-name {
+  min-width: 11rem;
+  text-align: center;
+}
+
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
+  gap: 1rem;
+  margin: 0 0 1rem;
+}
+
+.tiles > div,
+.panel {
+  padding: 1rem 1.25rem;
+  background: #fff;
+  border: 1px solid #d9e2ec;
+  border-radius: 8px;
+}
+
+.tiles dt {
+  color: #52606d;
+}
+
+.tiles dd {
+  margin: 0.25rem 0 0;
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.panel {
+  margin-bottom: 1rem;
+}
+
+.panel table {
+  border: 0;
+}
+
+.panel details {
+  margin-top: 1rem;
+}
+
+.panel summary {
+  color: #0b5cad;
+  cursor: pointer;
+}
+
+.plot {
+  position: relative;
+}
+
+.chart svg {
+  display: block;
+}
+
+.chart text {
+  font-size: 0.75rem;
+  fill: #52606d;
+}
+
+.chart .grid {
+  stroke: #e7e7e7;
+}
+
+.chart .baseline {
+  stroke: #c2c2c2;
+}
+
+.legend {
+  display: flex;
+  gap: 1rem;
+  margin: 0 0 0.5rem;
+  padding: 0;
+  list-style: none;
+  font-size: 0.875rem;
+}
+
+.legend span {
+  display: inline-block;
+  width: 0.75rem;
+  height: 0.75rem;
+  margin-right: 0.4rem;
+  border-radius: 2px;
+}
+
+.tooltip {
+  position: absolute;
+  top: 0;
+  padding: 0.4rem 0.6rem;
+  font-size: 0.8125rem;
+  white-space: nowrap;
+  background: #fff;
+  border: 1px solid #bcccdc;
+  border-radius: 4px;
+  box-shadow: 0 2px 6px rgb(0 0 0 / 12%);
+  pointer-events: none;
+}
+
+.tooltip .key {
+  display: inline-block;
+  width: 0.75rem;
+  height: 3px;
+  margin-right: 0.4rem;
+  vertical-align: middle;
+}
+
+.bars .bar {
+  width: 45%;
+}
+
+.bars .bar span {
+  display: block;
+  height: 1rem;
+  min-width: 2px;
+  border-radius: 0 4px 4px 0;
+}
+
+@media (max-width: 40rem) {
+  .bars .bar,
+  .bars th:nth-child(2) {
+    display: none;
+  }
+}
+
+.check-table {
+  overflow-x: auto;
+}
+
+.check-table th,
+.check-table td {
+  padding: 0.35rem 0.4rem;
+}
+
+.check-table input,
+.check-table select {
+  margin: 0;
+  padding: 0.3rem;
+}
+
+.check-table input[type='checkbox'] {
+  width: auto;
+}
+
+.check-table input.amount {
+  min-width: 7rem;
+}
+
+.check-table input.wide {
+  min-width: 14rem;
+}
+
+.check-table .doubt {
+  background: #fff3c4;
+  border: 2px solid #b44d12;
+}
+
+.check-table tr.skipped {
+  opacity: 0.6;
+}
+
+.note {
+  font-size: 0.8125rem;
+}
+
+.warning {
+  padding: 0.5rem 0.75rem;
+  background: #fff3c4;
+  border-radius: 4px;
+}
+
+/* The table for checking a statement needs more room than the other pages */
+.page:has(.check-table) {
+  max-width: 78rem;
+}
+
+.check-table select {
+  min-width: 10.5rem;
+}
+
+.demo {
+  padding: 0.2rem 0.6rem;
+  font-size: 0.8125rem;
+  background: #fff3c4;
+  border-radius: 4px;
+}
+
+.login {
+  display: grid;
+  grid-template-columns: minmax(0, 27rem) minmax(0, 32rem);
+  gap: 3rem 8vw;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 2rem;
+  color: #fff;
+  background: linear-gradient(90deg, #2fd3d3, #2f6f9f 48%, #30408a 70%, #310a68);
+}
+
+.login-art {
+  display: block;
+  width: 100%;
+}
+
+.login .app-name {
+  margin: 0 0 0.25rem;
+  font-size: 1.1rem;
+}
+
+.login h1 {
+  margin-bottom: 1.5rem;
+  font-size: 2.6rem;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.login label {
+  margin-bottom: 1.75rem;
+  font-weight: 500;
+}
+
+.login input {
+  padding: 0.6rem 0.25rem;
+  color: #fff;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid #dbe4f5;
+  border-radius: 0;
+}
+
+.login input:focus {
+  outline: none;
+  border-bottom-color: #35e07a;
+  box-shadow: 0 2px 0 #35e07a;
+}
+
+/* Keeps saved usernames and passwords readable when the browser fills them in */
+.login input:autofill {
+  -webkit-text-fill-color: #fff;
+  caret-color: #fff;
+  transition: background-color 99999s;
+}
+
+.login button {
+  display: block;
+  margin-left: auto;
+  padding: 0.6rem 1.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #0c1445;
+  background: #35d92b;
+  border-color: #35d92b;
+}
+
+.login button:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 2px;
+}
+
+.login .notice {
+  margin: 0 0 1.5rem;
+  background: rgb(255 255 255 / 14%);
+}
+
+.login .error {
+  padding: 0.5rem 0.75rem;
+  color: #7a0616;
+  background: #ffe3e6;
+  border-radius: 4px;
+}
+
+@media (max-width: 52rem) {
+  .login {
+    grid-template-columns: minmax(0, 28rem);
+    gap: 1.5rem;
+    align-content: center;
+    background: linear-gradient(180deg, #2fd3d3, #2f6f9f 28%, #30408a 50%, #310a68);
+  }
+
+  .login-art {
+    width: 13rem;
+    margin: 0 auto;
+  }
+}
